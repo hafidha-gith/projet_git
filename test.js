@@ -10,3 +10,6 @@ console.log("la valeur de z est:",z)
 
 z=x*y
 console.log("la valeur de z est:",z)
+
+z=x/y
+console.log("la valeur de z est:",z)
